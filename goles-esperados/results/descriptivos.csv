@@ -1,0 +1,10 @@
+competicion,grupo,partidos,remates_sin_penal,goles_sin_penal,tasa_gol,xg_statsbomb_medio,remates_por_partido,distancia_media_m,pct_cabeza,pct_ff_disponible,penales,goles_penal,tasa_penal,xg_statsbomb_penal
+Premier League 2015/16,ligas,380,9816,913,0.093,0.0917,25.83,17.5,16.4,100.0,91,74,0.813,0.784
+La Liga 2015/16,ligas,380,9070,945,0.1042,0.0996,23.87,17.48,16.5,100.0,97,69,0.711,0.784
+Bundesliga 2015/16,ligas,34,828,82,0.099,0.0996,24.35,16.9,18.0,100.0,10,8,0.8,0.784
+Serie A 2015/16,ligas,380,9875,857,0.0868,0.0836,25.99,18.72,14.4,100.0,121,93,0.769,0.784
+Ligue 1 2015/16,ligas,377,8720,851,0.0976,0.0922,23.13,18.1,18.3,100.0,91,64,0.703,0.784
+Mundial 2018,mundiales,64,1638,135,0.0824,0.0916,25.59,17.68,18.9,100.0,29,22,0.759,0.784
+Mundial 2022,mundiales,64,1428,152,0.1064,0.0966,22.31,16.85,17.6,100.0,23,17,0.739,0.784
+Mundial Femenino 2019,mundiales,52,1279,119,0.093,0.0915,24.6,17.21,19.2,100.0,26,18,0.692,0.784
+Mundial Femenino 2023,mundiales,64,1607,135,0.084,0.0902,25.11,16.25,21.0,100.0,27,20,0.741,0.784

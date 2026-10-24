@@ -1,0 +1,14 @@
+name: xg
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - pyarrow
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - lightgbm
+  - matplotlib
+  - requests

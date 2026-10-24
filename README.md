@@ -22,6 +22,7 @@ miscelaneas/
 
 | Carpeta | Descripción | Estado |
 |---|---|---|
+| [`goles-esperados/`](goles-esperados/) | Modelos de goles esperados (xG) con datos abiertos de StatsBomb: revisión, seis modelos y contraste con Mundiales | v1 completa |
 | [`proyecto-ejemplo/`](proyecto-ejemplo/) | Ejemplo de la convención de carpetas | plantilla |
 
 ## Convenciones

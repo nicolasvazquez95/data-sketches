@@ -1,0 +1,5 @@
+# Crudos descargados de StatsBomb (se regeneran con scripts/01_descargar_remates.py)
+data/raw/
+
+# Features derivadas: se regeneran en ~15 s con scripts/02_features.py
+data/processed/features_*.parquet
