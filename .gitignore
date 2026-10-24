@@ -1,0 +1,53 @@
+# ---- Sistema operativo ----
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# ---- Editores ----
+.vscode/
+.idea/
+*.swp
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---- Julia ----
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+
+# ---- R ----
+.Rhistory
+.RData
+.Rproj.user/
+
+# ---- LaTeX ----
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.bcf
+*.run.xml
+
+# ---- Datos y resultados locales ----
+**/data/raw/
+.env
