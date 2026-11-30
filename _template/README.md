@@ -1,4 +1,4 @@
-# proyecto-ejemplo
+# _template
 
 Carpeta de ejemplo de la convención del repositorio. Copiar este README al
 crear un proyecto nuevo y completar cada sección.
@@ -12,7 +12,7 @@ Qué es el proyecto y qué pregunta o problema resuelve.
 Describir acá la estructura elegida para este proyecto, por ejemplo:
 
 ```
-proyecto-ejemplo/
+mi-proyecto/
 ├── README.md
 ├── src/          # código
 ├── notebooks/    # exploración

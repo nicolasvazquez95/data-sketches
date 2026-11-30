@@ -1,44 +1,33 @@
-# miscelaneas
+# Small data projects
 
-Repositorio de proyectos varios. Cada proyecto vive en su propia carpeta en la
-raíz del repositorio y es independiente de los demás: tiene su propio README,
-sus dependencias y la estructura interna que mejor le convenga (paquete Python,
-proyecto Julia, documento LaTeX, análisis de datos, etc.).
+Short, self-contained analyses: one question, real data, honest evaluation. Each project lives in its own folder with
+its own README, dependencies and reproduction steps.
 
-## Estructura
+## Projects
 
-```
-miscelaneas/
-├── README.md            # este archivo: índice de proyectos
-├── LICENSE
-├── .gitignore           # reglas comunes a todos los proyectos
-├── .gitattributes
-└── <proyecto>/
-    ├── README.md        # qué es, cómo correrlo, estado
-    └── ...              # estructura propia del proyecto
-```
+### [Expected goals (xG)](goles-esperados/)
+<a href="goles-esperados/"><img src="goles-esperados/figures/overview_models.png" width="100%" alt="xG models: log-loss by model and calibration"></a>
 
-## Proyectos
+Six models of the probability that a football shot becomes a goal, trained on 30,596 shots from StatsBomb Open Data.
+**An open model matches StatsBomb's commercial xG** (log-loss 0.254 vs. 0.257). Better features beat a fancier algorithm,
+and models that see the defence transfer from club leagues to four World Cups without recalibration.
+*Python · logistic regression, GAM, LightGBM · calibration · match-level bootstrap · distribution shift*
 
-| Carpeta | Descripción | Estado |
-|---|---|---|
-| [`goles-esperados/`](goles-esperados/) | Modelos de goles esperados (xG) con datos abiertos de StatsBomb: revisión, seis modelos y contraste con Mundiales | v1 completa |
-| [`proyecto-ejemplo/`](proyecto-ejemplo/) | Ejemplo de la convención de carpetas | plantilla |
+## Related projects (own repositories)
 
-## Convenciones
+- [**awm-argentina**](https://github.com/nicolasvazquez95/awm-argentina): how concentrated is wealth in Latin America?
+  A kinetic model of wealth exchange, fitted to survey microdata, tax records and WID for Argentina, Brazil, Chile and
+  Uruguay. The answer hinges on how each source measures the top 1%.
 
-- Nombre de carpeta en minúsculas, con guiones: `mi-proyecto`.
-- Cada proyecto tiene un `README.md` con descripción, requisitos y cómo ejecutarlo.
-- Las dependencias se declaran dentro de la carpeta del proyecto
-  (`environment.yml`, `pyproject.toml`, `Project.toml`, `renv.lock`, ...),
-  nunca en la raíz.
-- Si un proyecto necesita reglas de `.gitignore` propias, van en un
-  `.gitignore` dentro de su carpeta.
-- Datos crudos pesados no se versionan: se documenta en el README del proyecto
-  de dónde se descargan.
+## Conventions
 
-## Agregar un proyecto
+- One folder per project, lower-case with hyphens: `my-project/`.
+- Each project has a `README.md` with the question, findings, data, and how to reproduce it.
+  [`_template/`](_template/) is the starting point.
+- Dependencies are declared inside the project folder (`environment.yml`, `pyproject.toml`, `Project.toml`, ...),
+  never at the root. Project-specific `.gitignore` rules go inside the project folder too.
+- Heavy raw data are not versioned; each README says where to download them.
 
-1. Crear la carpeta `<proyecto>/` en la raíz.
-2. Copiar `proyecto-ejemplo/README.md` como punto de partida.
-3. Agregar una fila a la tabla de proyectos de este README.
+## License
+
+[MIT](LICENSE). Third-party data keep their own terms (see each project's README).
