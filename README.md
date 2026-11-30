@@ -13,6 +13,8 @@ Six models of the probability that a football shot becomes a goal, trained on 30
 and models that see the defence transfer from club leagues to four World Cups without recalibration.
 *Python · logistic regression, GAM, LightGBM · calibration · match-level bootstrap · distribution shift*
 
+Data: <a href="https://github.com/statsbomb/open-data"><picture><source media="(prefers-color-scheme: dark)" srcset="goles-esperados/assets/hudl-statsbomb-logo-white.png"><img src="goles-esperados/assets/hudl-statsbomb-logo-default.png" height="18" alt="Hudl StatsBomb" align="absmiddle"></picture></a>
+
 ## Related projects (own repositories)
 
 - [**awm-argentina**](https://github.com/nicolasvazquez95/awm-argentina): how concentrated is wealth in Latin America?

@@ -5,6 +5,16 @@ data, evaluated on 7,713 shots from unseen matches and then, without retraining,
 
 <p align="center"><img src="figures/overview_shotmap.png" width="70%" alt="Shots from unseen matches on half a pitch, coloured by predicted xG"></p>
 
+<p align="center">
+  Data:&nbsp;
+  <a href="https://github.com/statsbomb/open-data">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/hudl-statsbomb-logo-white.png">
+      <img src="assets/hudl-statsbomb-logo-default.png" height="22" alt="Hudl StatsBomb">
+    </picture>
+  </a>
+</p>
+
 ## The question
 
 An expected-goals model scores each shot by how likely it is to go in, given where it was taken from, with which part of
@@ -47,6 +57,8 @@ Per-match xG from the first half of the season predicts goals in the second half
 and 0.66 for shots (the intervals overlap).
 
 ## Data
+
+<a href="https://github.com/statsbomb/open-data"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hudl-statsbomb-logo-white.png"><img src="assets/hudl-statsbomb-logo-default.png" height="22" alt="Hudl StatsBomb"></picture></a>
 
 [StatsBomb Open Data](https://github.com/statsbomb/open-data). Data provided by StatsBomb. Under the
 [StatsBomb Public Data User Agreement](https://github.com/statsbomb/open-data/blob/master/LICENSE.pdf) the data cannot
