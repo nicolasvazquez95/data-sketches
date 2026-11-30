@@ -1,5 +1,6 @@
-# Crudos descargados de StatsBomb (se regeneran con scripts/01_descargar_remates.py)
+# Datos de StatsBomb y todo lo que los contenga a nivel de remate: el acuerdo de uso
+# (StatsBomb Public Data User Agreement, cláusulas 1.2.1 y 7) no permite redistribuirlos.
+# Se regeneran con el pipeline (ver README).
 data/raw/
-
-# Features derivadas: se regeneran en ~15 s con scripts/02_features.py
-data/processed/features_*.parquet
+data/processed/*.parquet
+results/predicciones_*.parquet

@@ -48,7 +48,10 @@ and 0.66 for shots (the intervals overlap).
 
 ## Data
 
-[StatsBomb Open Data](https://github.com/statsbomb/open-data). Data provided by StatsBomb.
+[StatsBomb Open Data](https://github.com/statsbomb/open-data). Data provided by StatsBomb. Under the
+[StatsBomb Public Data User Agreement](https://github.com/statsbomb/open-data/blob/master/LICENSE.pdf) the data cannot
+be redistributed, so this repository versions only aggregated results and figures: the shot-level files are rebuilt by
+the pipeline below.
 
 | Set | Matches | Non-penalty shots | Use |
 |---|---|---|---|
@@ -92,10 +95,10 @@ scripts/      data pipeline: download, features, evaluation, World Cups, README 
   02_features.py            features and exploratory figures
   03_evaluar.py             metrics on the held-out league matches
   04_mundiales.py           transfer to the World Cups
-  05_overview_figures.py    README figures, from versioned files only (seconds)
+  05_overview_figures.py    README figures (seconds, after the pipeline)
 models/       one script per model (logistic, extended logistic, GAM, LightGBM)
-data/         processed shots are versioned; raw match files are not
-results/      metrics, coefficients and predictions
+data/         StatsBomb data, not versioned (rebuilt by the pipeline)
+results/      metrics and coefficients (versioned); per-shot predictions are rebuilt by the pipeline
 figures/      all figures
 theory/       literature review (Spanish)
 summary.md    full write-up with every table (Spanish)
@@ -106,13 +109,12 @@ summary.md    full write-up with every table (Spanish)
 ```bash
 conda env create -f environment.yml
 conda activate xg
-python scripts/05_overview_figures.py     # README figures, no training needed
 ```
 
-Full pipeline, from the project folder:
+Then, from the project folder:
 
 ```bash
-python scripts/01_descargar_remates.py    # optional: the extracted shots are already in data/processed/
+python scripts/01_descargar_remates.py    # downloads StatsBomb Open Data and extracts the shots (~3 min)
 python scripts/02_features.py
 python models/01_logistica_dist_angulo.py
 python models/02_logistica_extendida.py
@@ -120,6 +122,7 @@ python models/03_gam.py
 python models/04_gradient_boosting.py
 python scripts/03_evaluar.py
 python scripts/04_mundiales.py
+python scripts/05_overview_figures.py     # README figures
 ```
 
 ## Possible extensions

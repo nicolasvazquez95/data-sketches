@@ -1,7 +1,9 @@
 """Overview figures for the README (English).
 
-Uses only versioned files (results/ and data/processed/remates_*.parquet):
-no model training, no download, runs in a few seconds.
+Reads the metric tables in results/ (versioned) and, for the shot map, the
+per-shot files that the pipeline writes (data/processed/remates_*.parquet and
+results/predicciones_*.parquet). Those contain StatsBomb data and are not
+versioned: run the pipeline first (see README). Runs in a few seconds.
 
     python scripts/05_overview_figures.py
 
