@@ -11,6 +11,7 @@ its own README, dependencies and reproduction steps.
 Six models of the probability that a football shot becomes a goal, trained on 30,596 shots from StatsBomb Open Data.
 **An open model matches StatsBomb's commercial xG** (log-loss 0.254 vs. 0.257). Better features beat a fancier algorithm,
 and models that see the defence transfer from club leagues to four World Cups without recalibration.
+
 *Python · logistic regression, GAM, LightGBM · calibration · match-level bootstrap · distribution shift*
 
 Data: <a href="https://github.com/statsbomb/open-data"><picture><source media="(prefers-color-scheme: dark)" srcset="goles-esperados/assets/hudl-statsbomb-logo-white.png"><img src="goles-esperados/assets/hudl-statsbomb-logo-default.png" height="18" alt="Hudl StatsBomb" align="absmiddle"></picture></a>
